@@ -1,0 +1,6 @@
+INFO: app started
+WARN: low disk
+
+ERROR: failed to connect
+hello just text
+INFO: user logged in
