@@ -1,0 +1,5 @@
+Log Analyzer Report
+INFO: 2
+WARN: 1
+ERROR: 1
+TOTAL: 4
